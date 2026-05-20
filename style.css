@@ -1,0 +1,244 @@
+/* טעינת הפונט New Rocker ישירות מ-Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&display=swap');
+
+/* איפוס כללי של שוליים והעלמת העכבר המקורי */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: none;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    padding-bottom: 60px;
+    overflow-x: hidden; /* מונע סרגל גלילה אופקי מהפס הנע */
+}
+
+/* הבאנר העליון - הוחזר ליישור שמאל */
+.hero-banner {
+    position: relative;
+    height: 420px; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* ⬅️ מיושר לשמאל */
+    padding-left: 5%;             /* מרווח קטן מהדופן השמאלית */
+    overflow: hidden;
+    background-color: #000000;
+}
+
+/* תמונת הרקע של הבאנר */
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('tomatoesdd.jpg'); 
+    background-size: cover;
+    background-position: center;
+    opacity: 0.65;
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: left; /* ⬅️ טקסט מיושר לשמאל */
+}
+
+/* החלת הפונט New Rocker על הכותרות בבאנר */
+.hero-content h1 {
+    font-family: "New Rocker", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 4rem; 
+    margin-bottom: 0px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.hero-content h2 {
+    font-family: "New Rocker", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3.6rem;
+    color: #ffffff;
+    margin-top: -5px;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.hero-content .subtitle {
+    font-family: "New Rocker", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.8rem; 
+    color: #ffffff;
+    margin-top: 5px;
+    margin-left: 5px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+/* מיכל התוכן המרכזי - הוחזר להיצמד לשמאל */
+.container {
+    max-width: 1200px;
+    margin-left: 5%;      /* ⬅️ נצמד לשמאל עם מרווח אסתטי מהקצה */
+    margin-right: auto;
+    padding: 20px 20px 20px 0px; 
+}
+
+/* חלוקת האזור המרכזי לטורים */
+.main-content {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    align-items: flex-start;
+}
+
+/* טור הטקסט השמאלי */
+.text-column {
+    flex: 1.2;
+    text-align: left;
+    border-right: 2px solid #ffffff; 
+    padding-right: 40px;
+}
+
+.text-column p {
+    font-size: 1.05rem;
+    margin-bottom: 22px;
+    color: #dddddd;
+}
+
+/* טור התמונות הימני */
+.image-column {
+    flex: 0.8;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 450px; 
+}
+
+/* העגבנייה השחורה מקבלת רקע לבן */
+.tomato-logo {
+    width: 100%;
+    height: auto;
+    display: block;
+    background-color: #ffffff; 
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.gothic-art {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* אזור הגלריה ההיסטורית בתחתית - הוחזר לשמאל */
+.history-section {
+    margin-top: 60px;
+    text-align: left; /* ⬅️ כותרת מיושרת לשמאל */
+}
+
+.history-section h3 {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    font-weight: normal;
+    font-family: "New Rocker", system-ui;
+}
+
+/* תבנית הגריד שמסדרת את 4 התמונות בריבוע */
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px; 
+}
+
+.history-grid img {
+    width: 100%;
+    height: 320px;        
+    object-fit: contain;  
+    background-color: #000000; 
+    display: block;
+    border: none;             
+}
+
+/* הגדרות הפס הנע - נשאר 100% רוחב מסך ברקע */
+.ticker-wrap {
+    width: 100vw;         
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;   
+    margin-right: -50vw;
+    overflow: hidden; 
+    background-color: #000000;
+    padding: 15px 0;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.ticker {
+    display: inline-block;
+    white-space: nowrap; 
+    padding-left: 100%;  
+    animation: ticker 18s linear infinite; 
+}
+
+.ticker-item {
+    display: inline-block;
+    padding-right: 4rem; 
+    font-family: "New Rocker", system-ui; 
+    font-size: 2.2rem;   
+    color: #ff2222;      
+    text-transform: lowercase;
+}
+
+@keyframes ticker {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+}
+
+/* כפתור החנות האפור - מיושר יחסית לתוכן משמאל */
+.shop-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    max-width: 900px; 
+}
+
+.merch-btn {
+    background-color: #555555;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 35px;
+    font-size: 1.4rem;
+    display: inline-block;
+    transition: background-color 0.2s ease;
+    text-transform: lowercase;
+    font-family: "New Rocker", system-ui;
+}
+
+.merch-btn:hover {
+    background-color: #666666;
+}
+
+/* פוטר ליצירת קשר */
+.site-footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 1.1rem;
+    width: 100%;
+}
+
+.site-footer a {
+    color: #ffffff;
+    text-decoration: underline;
+}

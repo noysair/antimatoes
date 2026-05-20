@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You are here because you know... Tomatoes are Evil</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.js"></script>
+</head>
+<body>
+
+    <header class="hero-banner">
+        <div class="banner-overlay"></div>
+        <div class="hero-content">
+            <h1>You are here because you know...</h1>
+            <h2>Tomatoes are Evil</h2>
+            <p class="subtitle">(we hate tomatoes)</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="main-content">
+            
+            <div class="text-column">
+                <p>Tomato, tomatoes - loved by many, this member of the deadly nightshade family is commonly used in pizza, pasta, soup, juice, and all sorts of international cooking; but for some people the tomato is disgusting - evil in fact.</p>
+                
+                <p>A tomato can ruin a sandwich, a salad and even a portion of pasta. It is scientific fact that the goodness in the tomato is only truly released when it is pulverised - so could cream of tomato soup, passata and ketchup be the only way to consume them? This site is dedicated to those who know the truth: Tomatoes are evil.</p>
+                
+                <p>TOMATOES - Many think the big questio is are tomatoes a fruit or vegetable? Who cares - they ARE EVIL.</p>
+                
+                <p>For those that know, ONE PIP can ruin a good 'tomato free' sandwich. Just taking a tomato out of a sandwich isn't the answer.</p>
+                
+                <p>TOMATO KETCHUP? - well we like it, but you may not. It is mostly sugar and vinegar anyway.</p>
+                
+                <p>SOUP? - Cream of... like Heinz or Cambells is fine - just say no to chunks.</p>
+                
+                <p>POISON? - Tomatoes are part of the deadly nightshade family - so they are poison (If you eat enough). Some people with arthritis swear that nightshade vegetables — such as tomatoes — cause their arthritis to flare. Tomatoes have around 400 volatile compounds in them - Scientific Fact.</p>
+                
+                <p>GOOD FOR YOU? - Tomatoes do have good stuff in them but you can only get at it when they are pulverised - so take a supplement or see above..</p>
+            </div>
+            
+            <div class="image-column">
+                <img src="tomtoblack.png" alt="Black Tomato Logo" class="tomato-logo">
+                <img src="IMG_9545.jpg" alt="Gothic Tomato Art Illustration" class="gothic-art">
+            </div>
+            
+        </main>
+
+        <section class="history-section">
+            <h3>Historical evidence of the evil of tomatoes:</h3>
+            <div class="history-grid">
+                <img src="hitller.jpg" alt="Historical Evidence - Hitler">
+                <img src="binladen.jpg" alt="Historical Evidence - Bin Laden">
+                <img src="aichman.jpg" alt="Historical Evidence - Eichmann">
+                <img src="jeffry.jpg" alt="Historical Evidence - Jeffrey Dahmer">
+            </div>
+        </section>
+    </div>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <span class="ticker-item">evil tomatoes 🍅</span>
+            <span class="ticker-item">evil tomatoes 🍅</span>
+            <span class="ticker-item">evil tomatoes 🍅</span>
+            <span class="ticker-item">evil tomatoes 🍅</span>
+            <span class="ticker-item">evil tomatoes 🍅</span>
+            <span class="ticker-item">evil tomatoes 🍅</span>
+            <span class="ticker-item">evil tomatoes 🍅</span>
+            <span class="ticker-item">evil tomatoes 🍅</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="shop-section">
+            <a href="https://www.amazon.com/hate-Tomatoes-Shirt-gross-Funny/dp/B07CK61RXL?customId=B0752XJYNL&customizationToken=MC_Assembly_1%23B0752XJYNL&th=1&psc=1" target="_blank" class="merch-btn">
+                visit our merch shop
+            </a>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        <p>Connect us: <a href="mailto:anitomatoes@hate.co.il">anitomatoes@hate.co.il</a></p>
+    </footer>
+
+    <script>
+        function setup() {
+            let canvas = createCanvas(windowWidth, document.body.scrollHeight);
+            canvas.position(0, 0);
+            canvas.style('pointer-events', 'none'); 
+            noCursor(); 
+        }
+
+        function draw() {
+            clear(); 
+
+            push();
+            noStroke();
+            
+            // הגוף האדום של העגבנייה
+            fill(215, 35, 35);
+            ellipse(mouseX, mouseY, 24, 22);
+            
+            // העלים הירוקים למעלה
+            fill(45, 140, 45);
+            triangle(mouseX, mouseY - 11, mouseX - 4, mouseY - 15, mouseX + 1, mouseY - 11);
+            triangle(mouseX, mouseY - 11, mouseX + 4, mouseY - 15, mouseX - 1, mouseY - 11);
+            rect(mouseX - 1, mouseY - 15, 2, 5); 
+            
+            pop();
+        }
+
+        function windowResized() {
+            resizeCanvas(windowWidth, document.body.scrollHeight);
+        }
+    </script>
+
+</body>
+</html>
